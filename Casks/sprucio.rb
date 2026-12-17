@@ -1,6 +1,6 @@
 cask "sprucio" do
-  version "1.0.1"
-  sha256 "19452025793bfb9836d0540d653c0f0657f32f41cb575cd10464c9cb4836b764"
+  version "1.0.11"
+  sha256 "63a5cd9f30eced242f7f68943bdf85d1c08f1397d7abab458a27dd08cc9e1c6b"
 
   url "https://github.com/gyan-sharma/sprucio/releases/download/v#{version}/Sprucio-#{version}.dmg"
   name "Sprucio"
